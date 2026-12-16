@@ -9,7 +9,7 @@ Ce projet compare plusieurs modèles de régression pour estimer le loyer mensue
 
 ## Objectif
 
-Prévoir la variable `loyer_kfcfa` à partir de variables numériques et catégorielles telles que :
+Prédire la variable `loyer_kfcfa` à partir de variables numériques et catégorielles telles que :
 
 - le quartier et le type de bien ;
 - la surface, le nombre de pièces, de chambres et de salles de bains ;
@@ -33,17 +33,6 @@ Le notebook couvre les étapes suivantes :
 8. recherche des meilleurs hyperparamètres avec validation croisée ;
 9. comparaison des performances et estimation d'un logement d'exemple ;
 10. test bonus d'une régression sur `log(loyer)`.
-
-## Résultats principaux
-
-Sur l'échantillon de test, les modèles linéaire, Ridge et Lasso obtiennent des performances proches, avec un R² d'environ **0,79**. Le **Lasso avec alpha = 0,1** est recommandé comme compromis entre précision et interprétation.
-
-- Régression linéaire : R² ≈ 0,787
-- Ridge : R² ≈ 0,787
-- Lasso (alpha = 0,1) : meilleur RMSE et MAE parmi les principaux modèles
-- Loyer estimé pour un appartement de 110 m² à Mermoz : environ **716 000 FCFA par mois**
-
-Ces valeurs peuvent varier légèrement selon l'environnement d'exécution. Une modélisation sur le logarithme du loyer améliore nettement le score sur l'échelle logarithmique.
 
 ## Exécution
 
